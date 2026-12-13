@@ -16,3 +16,27 @@ profile at startup, and `// kosm:begin` blocks in them. Apps for those browsers 
   else.
 - **Reading:** `//`, `/* */` and `#` comments are skipped. Anything but `user_pref` (`pref`,
   `sticky_pref`, stray text) is an error naming the line.
+
+# ☦
+
+```
+   Ὤ
+ Ὁ   Ν
+Ι̅Ϲ̅ │ Χ̅Ϲ̅
+───┼───
+ΝΙ │ ΚΑ
+   ☦
+```
+
+Εἰς δόξαν τοῦ Θεοῦ<br>
+*To the glory of God*
+
+Τῇ Ὑπεραγίᾳ Θεοτόκῳ δόξα<br>
+*Glory to the Most Holy Theotokos*
+
+Δόξα τῷ Θεῷ πάντων ἕνεκεν<br>
+*Glory to God for all things*
+
+ΑΜΗΝ
+
+☦
